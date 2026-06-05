@@ -6,6 +6,7 @@ import "./styles/SocialIcons.css";
 import { TbNotes } from "react-icons/tb";
 import { useEffect } from "react";
 import HoverLinks from "./HoverLinks";
+import { assetPath } from "./utils/assetPath";
 
 const SocialIcons = () => {
   useEffect(() => {
@@ -78,7 +79,7 @@ const SocialIcons = () => {
       </div>
       <a
         className="resume-button"
-        href="/Ashutosh_Singh_Resume.pdf"
+        href={assetPath("/Ashutosh_Singh_Resume.pdf")}
         target="_blank"
         rel="noreferrer"
       >

@@ -2,27 +2,28 @@ import { useState, useCallback } from "react";
 import "./styles/Work.css";
 import WorkImage from "./WorkImage";
 import { MdArrowBack, MdArrowForward } from "react-icons/md";
+import { assetPath } from "./utils/assetPath";
 
 const projects = [
   {
     title: "CareerFlow",
     category: "AI-Powered Job Automation Engine",
     tools: "Next.js, Node.js, MongoDB, Express.js, LLMs, Docker",
-    image: "/images/placeholder.webp",
+    image: assetPath("/images/placeholder.webp"),
     link: "https://github.com/Ashu8874",
   },
   {
     title: "Voice AI",
     category: "Real-Time Voice Support Agent",
     tools: "Python, FastAPI, Ollama, Whisper, RAG",
-    image: "/images/placeholder.webp",
+    image: assetPath("/images/placeholder.webp"),
     link: "https://github.com/Ashu8874",
   },
   {
     title: "Real-Time Fraud Detection",
     category: "Live transaction monitoring and anomaly detection platform",
     tools: "Next.js, AI/ML Models, WebSockets, Redis, MongoDB",
-    image: "/images/placeholder.webp",
+    image: assetPath("/images/placeholder.webp"),
     link: "https://github.com/Ashu8874",
   },
 ];
